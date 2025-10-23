@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Notebook DELL Inspiron",
+        "preco": 3500
+    },
+    {
+        "id": 2,
+        "nome": "Mouse LOGITECH",
+        "preco": 120
+    },
+    {
+        "id": 3,
+        "nome": "Teclado Mecânico RAZER",
+        "preco": 250
+    },
+    {
+        "id": 4,
+        "nome": "Monito OLED SAMSUNG",
+        "preco": 5000
+    }
+
+]
